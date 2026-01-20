@@ -7,7 +7,7 @@
             <h1>Kriuk gurih yang ramah kantong, <span class="accent">teman semua momen</span>.</h1>
             <p class="lead">Dari cemilan santai sampai hampers kantor, Peyek Luwes siap hadir dengan tekstur tipis, tidak gampang remuk, dan rasa rempah yang pas.</p>
             <div class="hero-actions">
-                <a class="btn solid" href="#produk">Lihat Produk</a>
+                <a class="btn solid" href="{{ route('featured-products.index') }}">Lihat Produk</a>
             </div>
             <div class="meta">
                 <div><strong>5000+</strong><span>pack terjual</span></div>
